@@ -1,5 +1,5 @@
 {
-  "name": "eco-rust-systems-toolchain",
+  "name": "@eco/rust-systems-toolchain",
   "version": "1.0.0",
   "private": true,
   "type": "module",
